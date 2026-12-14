@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Abdulhamid Hamdy · Software Engineer</title>
+<meta name="claude:search" content="A one-page personal portfolio for a senior software engineer who builds AI agents and enterprise integrations. It shows an agent workflow diagram, a work history timeline, grouped skills and a grid of open-source projects with links to code and demos. Steel grey and black with a red accent, in light and dark themes.">
+<meta name="description" content="Senior software engineer building AI agents and enterprise integrations with Python, FastAPI and React. Based in Sofia.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@600;700&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#16191c);--panel:light-dark(#d5dbe0,#22272b);--ink:light-dark(#0c0d0e,#eef1f3);--mute:light-dark(#4a5258,#9aa4ab);--line:light-dark(#b9c1c7,#343b40);--red:#e8251a;--card:light-dark(#eef1f3,#1d2124)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px;scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Inter Tight",Inter,system-ui,sans-serif;line-height:1.08;margin:0}
+a{color:inherit}
+a:focus-visible,button:focus-visible{outline:3px solid var(--red);outline-offset:3px}
+.wrap{max-width:1240px;margin:0 auto;padding:0 clamp(16px,4vw,40px)}
+nav{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;gap:20px;min-height:60px;flex-wrap:wrap}
+nav b{font-family:"Inter Tight",sans-serif;margin-inline-end:auto}
+nav a{text-decoration:none;color:var(--mute);font-weight:500;padding:10px 0}
+nav a:hover{color:var(--ink)}
+@media(max-width:600px){nav .links{display:none}}
+.hero{background:var(--panel)}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(24px,5vw,64px);padding-block:clamp(40px,8vw,96px);align-items:center}
+@media(max-width:860px){.hero .wrap{grid-template-columns:minmax(0,1fr)}}
+.hero h1{font-size:clamp(34px,5.2vw,52px)}
+.role{font-size:clamp(18px,2.2vw,22px);margin:14px 0 18px;font-weight:500}
+.hero p{max-width:62ch;margin:0 0 24px;color:var(--ink)}
+.cta{display:flex;flex-wrap:wrap;gap:12px}
+.btn{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border:2px solid var(--ink);text-decoration:none;font-weight:500}
+.btn.p{background:var(--ink);color:var(--bg)}
+.flow{background:#0c0d0e;color:#eef1f3;padding:clamp(18px,3vw,28px);border-radius:4px;display:grid;gap:10px}
+.flow .cap{font-size:13px;color:#9aa4ab;margin-bottom:4px}
+.node{border:1px solid #3a4248;padding:12px 14px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.node b{font-family:"Inter Tight",sans-serif;font-weight:600}
+.node span{color:#9aa4ab;font-size:14px}
+.node.hot{border-color:var(--red)}
+.arrow{height:18px;width:2px;background:var(--red);margin-inline-start:22px}
+.row{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:10px}
+@media(max-width:420px){.row{grid-template-columns:minmax(0,1fr)}}
+section{padding-block:clamp(48px,7vw,88px);border-bottom:1px solid var(--line)}
+section h2{font-size:clamp(28px,3.6vw,40px);margin-bottom:28px}
+.about{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:clamp(24px,5vw,64px)}
+@media(max-width:860px){.about{grid-template-columns:minmax(0,1fr)}}
+.about p{margin:0 0 16px;max-width:66ch}
+.facts{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:1px;background:var(--line);border:1px solid var(--line);align-self:start}
+.facts div{background:var(--bg);padding:18px}
+.facts strong{display:block;font-family:"Inter Tight",sans-serif;font-size:32px;line-height:1.1}
+.facts small{color:var(--mute);font-size:14px}
+.job{display:grid;grid-template-columns:minmax(0,220px) minmax(0,1fr);gap:24px;padding:24px 0;border-top:1px solid var(--line)}
+.job:first-of-type{border-top:0;padding-top:0}
+@media(max-width:700px){.job{grid-template-columns:minmax(0,1fr);gap:6px}}
+.when{color:var(--mute);font-size:15px}
+.job h3{font-size:21px}
+.job .org{color:var(--mute);margin:4px 0 10px}
+.job ul{margin:0;padding-inline-start:20px}
+.job li{margin-bottom:6px;max-width:72ch}
+.now{color:var(--red);font-weight:500}
+.skills{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:16px}
+.sk{background:var(--card);padding:20px;border-top:3px solid var(--ink)}
+.sk h3{font-size:18px;margin-bottom:12px}
+.tags{display:flex;flex-wrap:wrap;gap:8px;list-style:none;margin:0;padding:0}
+.tags li{border:1px solid var(--line);padding:4px 10px;font-size:14px;background:var(--bg)}
+.projects{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:16px}
+.pj{border:1px solid var(--line);padding:22px;display:flex;flex-direction:column;gap:10px}
+.pj h3{font-size:20px}
+.pj p{margin:0;color:var(--mute);flex:1}
+.pj .stack{font-size:14px}
+.pj .links{display:flex;gap:18px;flex-wrap:wrap}
+.pj .links a{min-height:44px;display:inline-flex;align-items:center;font-weight:500}
+.note{color:var(--mute);font-size:14px;margin-top:20px}
+.contact{background:#0c0d0e;color:#eef1f3;border:0}
+.contact h2{color:#eef1f3}
+.contact p{max-width:60ch;color:#c9d0d5;margin:0 0 24px}
+.contact .btn{border-color:#eef1f3;color:#eef1f3}
+.contact .btn.p{background:var(--red);border-color:var(--red);color:#fff}
+footer{background:#0c0d0e;color:#9aa4ab;font-size:14px;padding:20px 0 32px}
+</style>
+</head>
+<body>
+<nav><div class="wrap"><b>Abdulhamid Hamdy</b><span class="links" style="display:contents"><a href="#about">About</a><a href="#experience">Experience</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#contact">Contact</a></span></div></nav>
+
+<header class="hero"><div class="wrap">
+  <div>
+    <h1>Abdulhamid Hamdy</h1>
+    <div class="role">Senior Software Engineer · AI agents and enterprise integrations</div>
+    <p>I build AI agents and the backend services, integrations and pipelines that put them into production. Nine years of shipping software, from React products to agentic tooling on IBM watsonx Orchestrate. Based in Sofia, Bulgaria.</p>
+    <div class="cta"><a class="btn p" href="#projects">See my work</a><a class="btn" href="https://github.com/axmxh">GitHub</a></div>
+  </div>
+  <div class="flow" aria-label="Diagram of an agent workflow I build">
+    <div class="cap">The kind of system I build</div>
+    <div class="node"><b>User request</b><span>chat or schedule</span></div>
+    <div class="arrow"></div>
+    <div class="node hot"><b>AI agent</b><span>watsonx Orchestrate</span></div>
+    <div class="arrow"></div>
+    <div class="row">
+      <div class="node"><b>Tools</b><span>OpenAPI, FastAPI</span></div>
+      <div class="node"><b>Workers</b><span>Redis, ARQ</span></div>
+    </div>
+    <div class="arrow"></div>
+    <div class="node"><b>Enterprise systems</b><span>legal-ops platforms</span></div>
+  </div>
+</div></header>
+
+<main>
+<section id="about"><div class="wrap">
+  <h2>About</h2>
+  <div class="about">
+    <div>
+      <p>I'm a senior software engineer working on agentic AI tooling and enterprise integrations for a legal AI platform at IBM. I own the work end to end: agents, tools and scheduled flows on watsonx Orchestrate, the FastAPI services behind them, integrations with legal-operations systems, and the CI/CD and OpenShift deployments that ship them.</p>
+      <p>Before that I spent several years building React and TypeScript products, including front-end work for KPMG US. I like working close to customers' real systems, which is why I'm drawn to forward deployed and AI engineering roles.</p>
+    </div>
+    <div class="facts">
+      <div><strong>9 yrs</strong><small>building software</small></div>
+      <div><strong>2024</strong><small>started on AI agents at IBM</small></div>
+      <div><strong>Python</strong><small>and FastAPI on the backend</small></div>
+      <div><strong>React</strong><small>and TypeScript on the front end</small></div>
+    </div>
+  </div>
+</div></section>
+
+<section id="experience"><div class="wrap">
+  <h2>Experience</h2>
+  <div id="jobs"></div>
+</div></section>
+
+<section id="skills"><div class="wrap">
+  <h2>Skills</h2>
+  <div class="skills" id="skl"></div>
+</div></section>
+
+<section id="projects"><div class="wrap">
+  <h2>Open-source projects</h2>
+  <div class="projects" id="pjs"></div>
+  <p class="note">Earlier personal projects from my front-end years, refreshed in 2026 to build on current tooling.</p>
+</div></section>
+
+<section id="contact" class="contact"><div class="wrap">
+  <h2>Let's talk</h2>
+  <p>I'm open to Forward Deployed Engineer and AI Engineer roles, in Europe or remote from Sofia.</p>
+  <div class="cta"><a class="btn p" href="https://github.com/axmxh">GitHub</a></div>
+</div></section>
+</main>
+<footer><div class="wrap">© <span id="yr">2026</span> Abdulhamid Hamdy</div></footer>
+
+<script>
+{
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const jobs=[
+ {when:'June 2024 to now',now:true,title:'Senior Software Engineer',org:'IBM US, contract via Avenga (via Musala Soft until July 2026) · Sofia',pts:[
+  'Build AI agents, tools and scheduled flows on IBM watsonx Orchestrate for a legal AI platform.',
+  'Built a scheduled invoice sync between legal-operations systems, and stopped duplicate runs under gateway timeouts with an async 202 Accepted pattern and Redis locking.',
+  'Integrate agents with enterprise legal-ops platforms and write the OpenAPI specs that expose services as agent tools.',
+  'Run CI/CD on GitHub Actions and deploy FastAPI services and Redis/ARQ workers to OpenShift, with an automated post-deploy configuration pipeline.',
+  'Built end-to-end tests for eDiscovery workflows and am moving them into CI.']},
+ {when:'July 2021 to April 2024',title:'Senior Front-end Engineer',org:'KPMG US, via Musala Soft',pts:['Built React and TypeScript products for KPMG US.']},
+ {when:'February 2020 to June 2021',title:'Senior Front-end Developer',org:'Uxbert Labs',pts:[]},
+ {when:'March 2018 to January 2020',title:'Front-end Developer',org:'International Turnkey Systems (ITS)',pts:[]},
+ {when:'June 2016 to February 2018',title:'Front-end Developer',org:'TESSRA Technologies',pts:[]},
+ {when:'2009 to 2014',title:'BSc, Computers and Systems Engineering',org:'Zagazig University',pts:[]}
+];
+document.getElementById('jobs').innerHTML=jobs.map(j=>`<div class="job"><div class="when">${esc(j.when)}${j.now?'<div class="now">Current</div>':''}</div><div><h3>${esc(j.title)}</h3><div class="org">${esc(j.org)}</div>${j.pts.length?'<ul>'+j.pts.map(p=>`<li>${esc(p)}</li>`).join('')+'</ul>':''}</div></div>`).join('');
+const skills=[
+ ['AI and agents',['IBM watsonx Orchestrate','Agents, tools and flows','watsonx.ai','OpenAPI tool integration','Agent evaluation','Prompt engineering','Claude Code']],
+ ['Backend',['Python','FastAPI','Redis','ARQ','REST','GraphQL','CouchDB / Cloudant']],
+ ['Frontend',['React','TypeScript','Next.js','Vue','Angular']],
+ ['Delivery',['GitHub Actions','OpenShift','Docker','Cypress','Jest']]
+];
+document.getElementById('skl').innerHTML=skills.map(([h,t])=>`<div class="sk"><h3>${esc(h)}</h3><ul class="tags">${t.map(x=>`<li>${esc(x)}</li>`).join('')}</ul></div>`).join('');
+const gh='https://github.com/axmxh/';
+const pj=[
+ {n:'genres',d:'Browse music genres and their artists, using the Deezer API.',s:'React, Redux',demo:'https://axmxh.github.io/genres/'},
+ {n:'geowox',d:'Dublin property listings on a map, with filters, price stats and Street View.',s:'React, Google Maps, Sass'},
+ {n:'contacts',d:'A contacts manager with a typed API service layer.',s:'React, TypeScript, Sass'},
+ {n:'todo-app',d:'A to-do app backed by a JSON REST API.',s:'Angular, TypeScript, json-server'},
+ {n:'search-app',d:'A search page with faceted navigation by category, brand and price.',s:'MongoDB, Express, React, Node.js'},
+ {n:'mobile-shop-app',d:'A small mobile phone shop with routed views and D3 charts.',s:'AngularJS, D3.js'},
+ {n:'memory-game',d:'A card-matching memory game.',s:'Vanilla JavaScript'},
+ {n:'workshop',d:'A news site with article pages, a slider and pagination.',s:'React, Sass'}
+];
+document.getElementById('pjs').innerHTML=pj.map(p=>`<article class="pj"><h3>${esc(p.n)}</h3><p>${esc(p.d)}</p><div class="stack">${esc(p.s)}</div><div class="links"><a href="${gh+esc(p.n)}">Code</a>${p.demo?`<a href="${esc(p.demo)}">Live demo</a>`:''}</div></article>`).join('');
+document.getElementById('yr').textContent=new Date().getFullYear();
+}
+</script>
+</body>
+</html>
