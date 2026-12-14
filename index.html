@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Abdulhamid Hamdy · Software Engineer</title>
-<meta name="claude:search" content="A one-page personal portfolio for a senior software engineer who builds AI agents and enterprise integrations. It shows a text diagram of an agent workflow, a work history, grouped skills, certifications and a list of open-source projects with links to code and demos. A plain, document-like layout with small mono section labels, thin rules and blue text links, in light and dark.">
+<meta name="claude:search" content="A one-page personal portfolio for a senior software engineer who builds AI agents and enterprise integrations. It shows a text diagram of an agent workflow, a work history, grouped skills, certifications and short write-ups of selected work. A plain, document-like layout with small mono section labels, thin rules and blue text links, in light and dark.">
 <meta name="description" content="Senior software engineer building legal-ops tooling, AI agents and enterprise integrations with Python, FastAPI and React. Based in Sofia.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -55,22 +55,18 @@ dl{margin:0;display:grid;grid-template-columns:200px minmax(0,1fr);gap:10px 20px
 @media(max-width:560px){dl{grid-template-columns:minmax(0,1fr);gap:2px}dd{margin-bottom:10px}}
 dt{font-weight:600}
 dd{margin:0;color:var(--mute)}
-.pj{display:grid;grid-template-columns:170px minmax(0,1fr);gap:2px 20px;padding:12px 0;border-bottom:1px solid var(--line)}
-.pj:first-child{padding-top:0}
-.pj:last-child{border-bottom:0}
-@media(max-width:560px){.pj{grid-template-columns:minmax(0,1fr)}}
-.pj h3{font:500 15px/1.7 var(--mono)}
-.pj p{margin:0}
-.pj .stack{color:var(--mute);font-size:14.5px;margin-top:2px}
-.pj .links{display:flex;gap:16px;font-size:15px}
-.pj .links a{min-height:32px;display:inline-flex;align-items:center}
+.case{padding-bottom:26px;margin-bottom:26px;border-bottom:1px solid var(--line)}
+.case h3{font-size:17px}
+.case .meta{font:13px/1.8 var(--mono);color:var(--mute);margin:2px 0 10px}
+.case p{margin:0 0 8px;max-width:66ch}
+.case b{font-weight:600}
 .note{color:var(--mute);font-size:15px;margin:16px 0 0}
 .contact p{margin:0 0 12px;max-width:60ch}
 footer .wrap{color:var(--mute);font-size:14px;padding-block:28px 44px;border-top:1px solid var(--line)}
 </style>
 </head>
 <body>
-<nav><div class="wrap"><b>Abdulhamid Hamdy</b><span class="links" style="display:contents"><a href="#about">About</a><a href="#experience">Experience</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#contact">Contact</a></span></div></nav>
+<nav><div class="wrap"><b>Abdulhamid Hamdy</b><span class="links" style="display:contents"><a href="#about">About</a><a href="#experience">Experience</a><a href="#skills">Skills</a><a href="#projects">Work</a><a href="#contact">Contact</a></span></div></nav>
 
 <main class="wrap">
 <header class="hero">
@@ -118,10 +114,30 @@ footer .wrap{color:var(--mute);font-size:14px;padding-block:28px 44px;border-top
 </section>
 
 <section id="projects">
-  <h2>Projects</h2>
+  <h2>Selected work</h2>
   <div>
-    <div id="pjs"></div>
-    <p class="note">Earlier personal projects from my front-end years, refreshed in 2026 to build on current tooling.</p>
+    <article class="case">
+      <h3>Invoice-payment sync between two legal-ops platforms</h3>
+      <div class="meta">watsonx Orchestrate · FastAPI · Redis/ARQ · OpenShift</div>
+      <p><b>Problem.</b> The team reconciled 50 to 100 invoices by hand every payment cycle, copying payment data from one platform to the other.</p>
+      <p><b>What I built.</b> A scheduled flow that moves payment data across, with the field mapping, status transforms and error handling designed around both systems. Runs return 202 Accepted and do the work in background workers, and a Redis lock keeps two runs from ever overlapping.</p>
+      <p><b>Outcome.</b> Manual reconciliation was replaced by a job that runs on its own.</p>
+    </article>
+    <article class="case">
+      <h3>An agentic workflow the legal team can own</h3>
+      <div class="meta">watsonx Orchestrate · AI Agent Lab · OpenAPI tools · FastAPI</div>
+      <p><b>Problem.</b> The legal-operations team wanted to automate recurring work, and to keep changing it without waiting on engineers.</p>
+      <p><b>What I built.</b> A low-code agentic workflow on watsonx Orchestrate, backed by tools exposed through OpenAPI and FastAPI, which I demoed to the team's leadership.</p>
+      <p><b>Outcome.</b> Sign-off to build out the full workflow.</p>
+    </article>
+    <article class="case">
+      <h3>Evaluation, observability and delivery for LLM tools</h3>
+      <div class="meta">IBM AgentOps · Langfuse · Instana · GitHub Actions · Cypress</div>
+      <p><b>Problem.</b> LLM features have to be measured and shipped as carefully as any other software.</p>
+      <p><b>What I built.</b> Instrumentation that tracks accuracy, latency and cost for each LLM application, a GitHub Actions pipeline that deploys FastAPI services and workers to OpenShift and configures them automatically, and end-to-end Cypress tests on the internal Dash tools.</p>
+      <p><b>Outcome.</b> Quality and cost are visible for every app, and releases go out the same way each time.</p>
+    </article>
+    <p class="note">Work done for a client is described in general terms. My personal code is on <a href="https://github.com/axmxh">GitHub</a>.</p>
   </div>
 </section>
 
@@ -171,18 +187,7 @@ const skills=[
  ['Delivery and testing',['GitHub Actions','OpenShift','Docker','Cypress','Jest','React Testing Library']]
 ];
 document.getElementById('skl').innerHTML=skills.map(([h,t])=>`<dt>${esc(h)}</dt><dd>${t.map(esc).join(', ')}</dd>`).join('');
-const gh='https://github.com/axmxh/';
-const pj=[
- {n:'genres',d:'Browse music genres and their artists, using the Deezer API.',s:'React, Redux',demo:'https://axmxh.github.io/genres/'},
- {n:'geowox',d:'Dublin property listings on a map, with filters, price stats and Street View.',s:'React, Google Maps, Sass'},
- {n:'contacts',d:'A contacts manager with a typed API service layer.',s:'React, TypeScript, Sass'},
- {n:'todo-app',d:'A to-do app backed by a JSON REST API.',s:'Angular, TypeScript, json-server'},
- {n:'search-app',d:'A search page with faceted navigation by category, brand and price.',s:'MongoDB, Express, React, Node.js'},
- {n:'mobile-shop-app',d:'A small mobile phone shop with routed views and D3 charts.',s:'AngularJS, D3.js'},
- {n:'memory-game',d:'A card-matching memory game.',s:'Vanilla JavaScript'},
- {n:'workshop',d:'A news site with article pages, a slider and pagination.',s:'React, Sass'}
-];
-document.getElementById('pjs').innerHTML=pj.map(p=>`<article class="pj"><h3>${esc(p.n)}</h3><div><p>${esc(p.d)}</p><div class="stack">${esc(p.s)}</div><div class="links"><a href="${gh+esc(p.n)}">Code</a>${p.demo?`<a href="${esc(p.demo)}">Live demo</a>`:''}</div></div></article>`).join('');
+
 document.getElementById('yr').textContent=new Date().getFullYear();
 }
 </script>
