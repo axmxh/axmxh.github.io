@@ -4,8 +4,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Abdulhamid Hamdy · Software Engineer</title>
-<meta name="claude:search" content="A one-page personal portfolio for a senior software engineer who builds AI agents and enterprise integrations. It shows an agent workflow diagram, a work history timeline, grouped skills and a grid of open-source projects with links to code and demos. Steel grey and black with a red accent, in light and dark themes.">
-<meta name="description" content="Senior software engineer building AI agents and enterprise integrations with Python, FastAPI and React. Based in Sofia.">
+<meta name="claude:search" content="A one-page personal portfolio for a senior software engineer who builds AI agents and enterprise integrations. It shows an agent workflow diagram, a work history timeline, grouped skills, certifications and a grid of open-source projects with links to code and demos. Steel grey and black with a red accent, in light and dark themes.">
+<meta name="description" content="Senior software engineer building legal-ops tooling, AI agents and enterprise integrations with Python, FastAPI and React. Based in Sofia.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@600;700&family=Inter:wght@400;500&display=swap" rel="stylesheet">
@@ -67,6 +67,9 @@ section h2{font-size:clamp(28px,3.6vw,40px);margin-bottom:28px}
 .sk h3{font-size:18px;margin-bottom:12px}
 .tags{display:flex;flex-wrap:wrap;gap:8px;list-style:none;margin:0;padding:0}
 .tags li{border:1px solid var(--line);padding:4px 10px;font-size:14px;background:var(--bg)}
+.extra{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:16px;margin-top:28px}
+.extra h3{font-size:18px;margin-bottom:8px}
+.extra ul{margin:0;padding-inline-start:20px}
 .projects{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:16px}
 .pj{border:1px solid var(--line);padding:22px;display:flex;flex-direction:column;gap:10px}
 .pj h3{font-size:20px}
@@ -89,9 +92,9 @@ footer{background:#0c0d0e;color:#9aa4ab;font-size:14px;padding:20px 0 32px}
 <header class="hero"><div class="wrap">
   <div>
     <h1>Abdulhamid Hamdy</h1>
-    <div class="role">Senior Software Engineer · AI agents and enterprise integrations</div>
-    <p>I build AI agents and the backend services, integrations and pipelines that put them into production. Nine years of shipping software, from React products to agentic tooling on IBM watsonx Orchestrate. Based in Sofia, Bulgaria.</p>
-    <div class="cta"><a class="btn p" href="#projects">See my work</a><a class="btn" href="https://github.com/axmxh">GitHub</a></div>
+    <div class="role">Senior Software Engineer · Legal-ops tooling and AI automation</div>
+    <p>I take a need from the business side, prototype it quickly and ship it as a tool the team can use and maintain: AI agents, LLM workflows and the integrations behind them. Over nine years of shipping software, from React products to agentic tooling on IBM watsonx Orchestrate. Based in Sofia, Bulgaria.</p>
+    <div class="cta"><a class="btn p" href="#projects">See my work</a><a class="btn" href="https://github.com/axmxh">GitHub</a><a class="btn" href="https://www.linkedin.com/in/axmxh/">LinkedIn</a></div>
   </div>
   <div class="flow" aria-label="Diagram of an agent workflow I build">
     <div class="cap">The kind of system I build</div>
@@ -105,6 +108,8 @@ footer{background:#0c0d0e;color:#9aa4ab;font-size:14px;padding:20px 0 32px}
     </div>
     <div class="arrow"></div>
     <div class="node"><b>Enterprise systems</b><span>legal-ops platforms</span></div>
+    <div class="arrow"></div>
+    <div class="node"><b>Evaluation and observability</b><span>AgentOps, Langfuse</span></div>
   </div>
 </div></header>
 
@@ -113,12 +118,12 @@ footer{background:#0c0d0e;color:#9aa4ab;font-size:14px;padding:20px 0 32px}
   <h2>About</h2>
   <div class="about">
     <div>
-      <p>I'm a senior software engineer working on agentic AI tooling and enterprise integrations for a legal AI platform at IBM. I own the work end to end: agents, tools and scheduled flows on watsonx Orchestrate, the FastAPI services behind them, integrations with legal-operations systems, and the CI/CD and OpenShift deployments that ship them.</p>
-      <p>Before that I spent several years building React and TypeScript products, including front-end work for KPMG US. I like working close to customers' real systems, which is why I'm drawn to forward deployed and AI engineering roles.</p>
+      <p>I'm a senior software engineer embedded with a legal-operations team at IBM, building AI tools and automation for an enterprise legal-AI platform. I turn their recurring work into agents, workflows and integrations that cut manual effort, and I own it end to end: watsonx Orchestrate agents and flows, FastAPI services, system integrations, evaluation and observability, and the CI/CD that ships them to OpenShift. I'm comfortable working directly with both technical and legal stakeholders.</p>
+      <p>Before that I spent seven years building web products: React and TypeScript for KPMG US, Next.js sites at Uxbert Labs, online-banking interfaces used by more than 10 banks at ITS, and a cloud modelling platform at a startup. I like working close to customers' real systems, which is why I'm drawn to forward deployed and AI engineering roles.</p>
     </div>
     <div class="facts">
-      <div><strong>9 yrs</strong><small>building software</small></div>
-      <div><strong>2024</strong><small>started on AI agents at IBM</small></div>
+      <div><strong>9+ yrs</strong><small>building software</small></div>
+      <div><strong>50 to 100</strong><small>invoices per cycle no longer reconciled by hand</small></div>
       <div><strong>Python</strong><small>and FastAPI on the backend</small></div>
       <div><strong>React</strong><small>and TypeScript on the front end</small></div>
     </div>
@@ -133,6 +138,10 @@ footer{background:#0c0d0e;color:#9aa4ab;font-size:14px;padding:20px 0 32px}
 <section id="skills"><div class="wrap">
   <h2>Skills</h2>
   <div class="skills" id="skl"></div>
+  <div class="extra">
+    <div><h3>Certifications</h3><ul><li>CompTIA Cloud Essentials</li><li>IBM Application Security Specialist (IBM Security AppScan)</li><li>IBM Mobile Application Developer</li><li>Front-End JavaScript Frameworks: AngularJS (Coursera)</li></ul></div>
+    <div><h3>Languages</h3><ul><li>Arabic: native</li><li>English: professional working proficiency</li></ul></div>
+  </div>
 </div></section>
 
 <section id="projects"><div class="wrap">
@@ -144,7 +153,7 @@ footer{background:#0c0d0e;color:#9aa4ab;font-size:14px;padding:20px 0 32px}
 <section id="contact" class="contact"><div class="wrap">
   <h2>Let's talk</h2>
   <p>I'm open to Forward Deployed Engineer and AI Engineer roles, in Europe or remote from Sofia.</p>
-  <div class="cta"><a class="btn p" href="https://github.com/axmxh">GitHub</a></div>
+  <div class="cta"><a class="btn p" href="https://www.linkedin.com/in/axmxh/">LinkedIn</a><a class="btn" href="https://github.com/axmxh">GitHub</a><a class="btn" href="https://codepen.io/axmxh">CodePen</a></div>
 </div></section>
 </main>
 <footer><div class="wrap">© <span id="yr">2026</span> Abdulhamid Hamdy</div></footer>
@@ -153,24 +162,37 @@ footer{background:#0c0d0e;color:#9aa4ab;font-size:14px;padding:20px 0 32px}
 {
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const jobs=[
- {when:'June 2024 to now',now:true,title:'Senior Software Engineer',org:'IBM US, contract via Avenga (via Musala Soft until July 2026) · Sofia',pts:[
-  'Build AI agents, tools and scheduled flows on IBM watsonx Orchestrate for a legal AI platform.',
-  'Built a scheduled invoice sync between legal-operations systems, and stopped duplicate runs under gateway timeouts with an async 202 Accepted pattern and Redis locking.',
-  'Integrate agents with enterprise legal-ops platforms and write the OpenAPI specs that expose services as agent tools.',
-  'Run CI/CD on GitHub Actions and deploy FastAPI services and Redis/ARQ workers to OpenShift, with an automated post-deploy configuration pipeline.',
-  'Built end-to-end tests for eDiscovery workflows and am moving them into CI.']},
- {when:'July 2021 to April 2024',title:'Senior Front-end Engineer',org:'KPMG US, via Musala Soft',pts:['Built React and TypeScript products for KPMG US.']},
- {when:'February 2020 to June 2021',title:'Senior Front-end Developer',org:'Uxbert Labs',pts:[]},
- {when:'March 2018 to January 2020',title:'Front-end Developer',org:'International Turnkey Systems (ITS)',pts:[]},
- {when:'June 2016 to February 2018',title:'Front-end Developer',org:'TESSRA Technologies',pts:[]},
- {when:'2009 to 2014',title:'BSc, Computers and Systems Engineering',org:'Zagazig University',pts:[]}
+ {when:'June 2024 to now',now:true,title:'Senior Software Engineer',org:'IBM US, client-embedded, via Avenga (via Musala Soft until July 2026) · Sofia',pts:[
+  'Turn legal-operations needs into working tools: agents, LLM workflows and automations on IBM watsonx Orchestrate, AI Agent Lab and watsonx.ai, from quick prototype to something the team can run and maintain.',
+  'Demoed an agentic workflow to the client\'s legal-operations leadership, built low-code so the legal team could own and extend it, and won sign-off to build out the full workflow.',
+  'Automated a scheduled invoice-payment sync between two legal-ops platforms, replacing manual reconciliation of 50 to 100 invoices per cycle. Designed the field mapping, status transforms and error handling, and stopped duplicate runs with an async 202 Accepted pattern and Redis locking.',
+  'Instrumented LLM applications with evaluation and observability using IBM AgentOps, Langfuse and IBM Instana, tracking accuracy, latency and cost.',
+  'Built dashboards and internal tools in Python and Dash, with end-to-end Cypress tests on the key workflows.',
+  'Built CI/CD on GitHub Actions that deploys FastAPI services and Redis/ARQ workers to OpenShift and configures them automatically.']},
+ {when:'July 2021 to April 2024',title:'Senior Front-end Engineer',org:'KPMG US, via Musala Soft',pts:[
+  'Delivered production features in React and TypeScript with over 80% test coverage.',
+  'Built a reusable React component library that raised component reuse by 30%.',
+  'Helped move the product from REST to GraphQL, improving efficiency by 40%.']},
+ {when:'February 2020 to June 2021',title:'Senior Front-end Developer',org:'Uxbert Labs',pts:[
+  'Led feature work in React and Next.js that grew site traffic by 40% and engagement by 25%.',
+  'Refactored with Redux and Styled Components, making pages load about 50% faster.',
+  'Integrated social media APIs to connect influencers with brands, and built a real-time chat on WebSockets.']},
+ {when:'March 2018 to January 2020',title:'Front-end Developer',org:'International Turnkey Systems (ITS)',pts:[
+  'Built and maintained online-banking interfaces, and created a reusable portal theme adopted by more than 10 banks.',
+  'Migrated legacy front-end code to React.']},
+ {when:'September 2017 to February 2018',title:'Front-end Developer',org:'Quadrant Middle East (alongside TESSRA)',pts:[
+  'Built the front end of Qarenhom.com, a services marketplace in Egypt, working with the designer for pixel-perfect UI using Sass, Gulp and npm.']},
+ {when:'June 2016 to February 2018',title:'Front-end Developer',org:'TESSRA Technologies',pts:[
+  'Helped a startup team build a cloud-based multiscale modelling platform, cutting computation time by 40%.']},
+ {when:'2009 to 2014',title:'BSc, Computers and Systems Engineering',org:'Zagazig University · graduation project: a minesweeper robot',pts:[]}
 ];
 document.getElementById('jobs').innerHTML=jobs.map(j=>`<div class="job"><div class="when">${esc(j.when)}${j.now?'<div class="now">Current</div>':''}</div><div><h3>${esc(j.title)}</h3><div class="org">${esc(j.org)}</div>${j.pts.length?'<ul>'+j.pts.map(p=>`<li>${esc(p)}</li>`).join('')+'</ul>':''}</div></div>`).join('');
 const skills=[
- ['AI and agents',['IBM watsonx Orchestrate','Agents, tools and flows','watsonx.ai','OpenAPI tool integration','Agent evaluation','Prompt engineering','Claude Code']],
- ['Backend',['Python','FastAPI','Redis','ARQ','REST','GraphQL','CouchDB / Cloudant']],
- ['Frontend',['React','TypeScript','Next.js','Vue','Angular']],
- ['Delivery',['GitHub Actions','OpenShift','Docker','Cypress','Jest']]
+ ['AI and agents',['IBM watsonx Orchestrate','watsonx.ai','IBM AI Agent Lab','LLM workflows','Agent orchestration','Tool use and function calling','Claude and OpenAI APIs','Prompt engineering']],
+ ['Evaluation and observability',['IBM AgentOps','Langfuse','IBM Instana','LLM evaluation and guardrails']],
+ ['Backend and integration',['Python','FastAPI','Flask','Dash','Node.js','GraphQL','REST and webhooks','Redis / ARQ','Data mapping']],
+ ['Frontend',['React','TypeScript','Next.js','Vue','Redux','Zustand','Storybook']],
+ ['Delivery and testing',['GitHub Actions','OpenShift','Docker','Cypress','Jest','React Testing Library']]
 ];
 document.getElementById('skl').innerHTML=skills.map(([h,t])=>`<div class="sk"><h3>${esc(h)}</h3><ul class="tags">${t.map(x=>`<li>${esc(x)}</li>`).join('')}</ul></div>`).join('');
 const gh='https://github.com/axmxh/';
