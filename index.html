@@ -160,15 +160,17 @@ const jobs=[
   'Automated a scheduled invoice-payment sync between two legal-ops platforms, replacing manual reconciliation of 50 to 100 invoices per cycle. Designed the field mapping, status transforms and error handling, and stopped duplicate runs with an async 202 Accepted pattern and Redis locking.',
   'Instrumented LLM applications with evaluation and observability using IBM AgentOps, Langfuse and IBM Instana, tracking accuracy, latency and cost.',
   'Built dashboards and internal tools in Python and Dash, with end-to-end Cypress tests on the key workflows.',
-  'Built CI/CD on GitHub Actions that deploys FastAPI services and Redis/ARQ workers to OpenShift and configures them automatically.']},
+  'Built CI/CD on GitHub Actions that deploys FastAPI services and Redis/ARQ workers to OpenShift and configures them automatically.',
+  'Delivered full-stack features across database queries, APIs, UI and tests, with accessibility (a11y) built in.']},
  {when:'July 2021 to April 2024',title:'Senior Front-end Engineer',org:'KPMG US, via Musala Soft',pts:[
-  'Delivered production features in React and TypeScript with over 80% test coverage.',
-  'Built a reusable React component library that raised component reuse by 30%.',
+  'Delivered production features in React, TypeScript and D3 with over 80% test coverage.',
+  'Built a reusable React component library in Storybook that raised component reuse by 30%.',
+  'Paired and reviewed code with the team, cutting bugs by 20%.',
   'Helped move the product from REST to GraphQL, improving efficiency by 40%.']},
  {when:'February 2020 to June 2021',title:'Senior Front-end Developer',org:'Uxbert Labs',pts:[
   'Led feature work in React and Next.js that grew site traffic by 40% and engagement by 25%.',
-  'Refactored with Redux and Styled Components, making pages load about 50% faster.',
-  'Integrated social media APIs to connect influencers with brands, and built a real-time chat on WebSockets.']},
+  'Refactored with Redux and Styled Components, making pages load about 50% faster and lifting search ranking by 30 positions.',
+  'Integrated social media APIs to connect influencers with brands, improving the accuracy of their metrics by 20%, and built a real-time chat on WebSockets.']},
  {when:'March 2018 to January 2020',title:'Front-end Developer',org:'International Turnkey Systems (ITS)',pts:[
   'Built and maintained online-banking interfaces, and created a reusable portal theme adopted by more than 10 banks.',
   'Migrated legacy front-end code to React.']},
@@ -176,14 +178,19 @@ const jobs=[
   'Built the front end of Qarenhom.com, a services marketplace in Egypt, working with the designer for pixel-perfect UI using Sass, Gulp and npm.']},
  {when:'June 2016 to February 2018',title:'Front-end Developer',org:'TESSRA Technologies',pts:[
   'Helped a startup team build a cloud-based multiscale modelling platform, cutting computation time by 40%.']},
- {when:'2009 to 2014',title:'BSc, Computers and Systems Engineering',org:'Zagazig University · graduation project: a minesweeper robot',pts:[]}
+ {when:'2015 to 2016',title:'Getting started',org:'Compexit, freelance and freeCodeCamp',pts:[
+  'Cloud computing internship at Compexit, a three-month scholarship in Node.js and MongoDB that led to the CompTIA Cloud Essentials certificate.',
+  'Built websites from PSD designs as a freelancer, and worked through freeCodeCamp projects.']},
+ {when:'2009 to 2014',title:'BSc, Computers and Systems Engineering',org:'Zagazig University · graduation project: a minesweeper robot',pts:[
+  'Competed in ROV and minesweeper robot competitions in 2013.',
+  'Volunteered with IEEE and a university robotics club, teaching junior students PCB design.']}
 ];
 document.getElementById('jobs').innerHTML=jobs.map(j=>`<div class="job"><div class="when">${esc(j.when)}</div><div><h3>${esc(j.title)}</h3><div class="org">${esc(j.org)}</div>${j.pts.length?'<ul>'+j.pts.map(p=>`<li>${esc(p)}</li>`).join('')+'</ul>':''}</div></div>`).join('');
 const skills=[
  ['AI and agents',['IBM watsonx Orchestrate','watsonx.ai','IBM AI Agent Lab','LLM workflows','Agent orchestration','Tool use and function calling','Claude and OpenAI APIs','Prompt engineering']],
  ['Evaluation and observability',['IBM AgentOps','Langfuse','IBM Instana','LLM evaluation and guardrails']],
- ['Backend and integration',['Python','FastAPI','Flask','Dash','Node.js','GraphQL','REST and webhooks','Redis / ARQ','Data mapping']],
- ['Frontend',['React','TypeScript','Next.js','Vue','Redux','Zustand','Storybook']],
+ ['Backend and integration',['Python','FastAPI','Flask','Dash','Node.js','GraphQL','REST and webhooks','Redis / ARQ','SQL and PostgreSQL','MongoDB','Data mapping']],
+ ['Frontend',['React','TypeScript','Next.js','Vue','Redux','Zustand','Storybook','D3','Tailwind CSS','Accessibility (a11y)']],
  ['Delivery and testing',['GitHub Actions','OpenShift','Docker','Cypress','Jest','React Testing Library']]
 ];
 document.getElementById('skl').innerHTML=skills.map(([h,t])=>`<dt>${esc(h)}</dt><dd>${t.map(esc).join(', ')}</dd>`).join('');
